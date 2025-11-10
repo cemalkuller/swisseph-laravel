@@ -1,0 +1,20 @@
+{
+    "name": "cemalkuller/swisseph-laravel",
+    "description": "Swiss Ephemeris wrapper for Laravel (Carbon 3, Windows/Herd compatible)",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "CemalKuller\\Swisseph\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "CemalKuller\\Swisseph\\SwissephServiceProvider"
+            ],
+            "aliases": {
+                "Swisseph": "CemalKuller\\Swisseph\\Facades\\Swisseph"
+            }
+        }
+    }
+}
